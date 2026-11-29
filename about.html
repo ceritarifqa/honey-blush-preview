@@ -307,6 +307,9 @@ button:disabled { cursor: not-allowed; }
 
 .nav a[aria-current="page"] { text-decoration-color: currentColor; }
 
+.footer__tagline { margin-top: 4px; font-size: 14px; color: var(--hb-mist); }
+.footer__legal { align-items: center; }
+.footer__legal a { min-height: 44px; min-width: 0; color: var(--hb-mist); }
 </style>
 </head>
 <body>
@@ -320,10 +323,11 @@ button:disabled { cursor: not-allowed; }
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html" aria-current="page">About me</a></li>
-        <!-- TODO: Treatments page (4 treatments), not built yet -->
-        <li><a href="index.html#treatment">Treatments</a></li>
-        <!-- TODO: Gallery page, not built yet -->
-        <li><span class="soon">Gallery<span class="soon-tag">(coming soon)</span></span></li>
+        <li><a href="treatments.html">Treatments</a></li>
+        <!-- TODO: Gallery (before & after) and Blog pages, not built yet -->
+        <li><span class="soon">Gallery<span class="soon-tag">(soon)</span></span></li>
+        <li><span class="soon">Blog<span class="soon-tag">(soon)</span></span></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
     <div class="header__actions">
@@ -340,14 +344,15 @@ button:disabled { cursor: not-allowed; }
   </div>
   <ul>
     <li><a href="index.html">Home</a></li>
-    <li><a href="about.html" aria-current="page" data-close>About me</a></li>
-    <li><a href="index.html#treatment">Treatments</a></li>
+    <li><a href="about.html">About me</a></li>
+    <li><a href="treatments.html">Treatments</a></li>
     <li><span class="soon">Gallery<span class="soon-tag">(coming soon)</span></span></li>
+    <li><span class="soon">Blog<span class="soon-tag">(coming soon)</span></span></li>
+    <li><a href="#contact" data-close>Contact</a></li>
   </ul>
   <a class="btn btn--blush menu__book" href="https://book.squareup.com/appointments/phnsexzwxhyohn/location/L5SD0TNCDJD6A/services" target="_blank" rel="noopener">Book now<span class="sr-only"> (opens in a new tab)</span></a>
-  <p class="menu__meta">Currumbin Waters QLD 4223 · <a href="tel:+61410191336">0410 191 336</a></p>
+  <p class="menu__meta">Currumbin Waters, Gold Coast · <a href="tel:+61410191336">0410 191 336</a></p>
 </div>
-
 
 <main id="main">
 
@@ -475,9 +480,8 @@ button:disabled { cursor: not-allowed; }
         </div>
       </div>
       <dl class="details">
-        <div><dt>Studio</dt><dd>Currumbin Waters QLD 4223. Exact address sent with your booking.</dd></div>
-        <!-- SAMPLE: confirm with Ami -->
-        <div><dt>Hours</dt><dd>Tuesday to Saturday, by appointment.</dd></div>
+        <div><dt>Studio</dt><dd>10 Mikonos Court, Currumbin Waters QLD 4223</dd></div>
+        <div><dt>Bookings</dt><dd>By appointment only</dd></div>
         <div><dt>Phone</dt><dd><a class="link" href="tel:+61410191336">0410 191 336</a></dd></div>
       </dl>
     </div>
@@ -488,27 +492,29 @@ button:disabled { cursor: not-allowed; }
 <footer class="footer on-dark">
   <div class="wrap">
     <div class="footer__top">
-      <a class="wordmark" href="index.html">Honey Blush Beauty</a>
+      <div>
+        <a class="wordmark" href="index.html">Honey Blush Beauty</a>
+        <p class="footer__tagline">Natural beauty. Sculpted with care.</p>
+      </div>
       <nav aria-label="Footer">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About me</a></li>
-          <li><a href="index.html#treatment">Treatments</a></li>
+          <li><a href="treatments.html">Treatments</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
       <div class="footer__contact">
-        <span>Currumbin Waters QLD 4223</span>
+        <span>Facial &amp; body sculpting, Currumbin Waters</span>
         <a href="tel:+61410191336">0410 191 336</a>
         <a href="https://www.instagram.com/honeyblush.beauty/" target="_blank" rel="noopener">Instagram @honeyblush.beauty<span class="sr-only"> (opens in a new tab)</span></a>
       </div>
     </div>
     <div class="footer__legal">
-      <!-- TODO: policy pages, not built yet -->
-      <span>Cancellation Policy (coming soon)</span>
-      <span>Privacy Policy (coming soon)</span>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="privacy.html">Privacy Policy</a>
       <span>© 2026 Honey Blush Beauty</span>
-      <span class="preview">Design preview. Opening hours are a sample.</span>
+      <span class="preview">Design preview.</span>
     </div>
   </div>
 </footer>
