@@ -312,6 +312,7 @@ button:disabled { cursor: not-allowed; }
 .details div { padding: 16px 0; border-bottom: 1px solid rgba(53, 54, 60, .3); display: grid; gap: 4px; }
 .details dt { font-size: 14px; }
 .details dd { margin: 0; font-size: 17px; }
+.details dd small { display: block; margin-top: 2px; font-size: 14px; }
 .details .link { font-weight: 400; }
 .details div { min-height: 44px; }
 @media (min-width: 860px) {
@@ -388,6 +389,7 @@ button:disabled { cursor: not-allowed; }
 .consult { background: var(--hb-nude); border-radius: 0 0 var(--motif) 0; padding: 32px 24px; display: grid; gap: 24px; margin-bottom: 56px; }
 .consult h3 { font-size: clamp(1.6rem, 1.3rem + 1vw, 2.1rem); }
 .consult__sub { margin-top: 6px; font-family: var(--font-heading); font-style: italic; font-size: 19px; }
+.consult__note { margin-top: 14px; font-size: 15px; font-weight: 500; }
 .consult p + p { margin-top: 12px; }
 .consult ul { border-top: 1px solid rgba(53, 54, 60, .25); }
 .consult li { padding: 10px 0; border-bottom: 1px solid rgba(53, 54, 60, .25); }
