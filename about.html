@@ -227,51 +227,27 @@ button:disabled { cursor: not-allowed; }
 }
 
 /* ============ PHILOSOPHY ============ */
-.philosophy { background: var(--hb-nude); padding: 72px 0 80px; }
+.philosophy { background: var(--hb-mist); padding: 72px 0 80px; }
 .philosophy .label { color: var(--hb-charcoal); }
 .philosophy .label::before { background: var(--hb-charcoal); }
-.philosophy__top { display: grid; gap: 36px; align-items: center; }
+.philosophy__top { display: grid; gap: 36px; align-items: start; }
 .philosophy__photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 50%; border-radius: 0 0 var(--motif) 0; }
-.philosophy__lead { margin-top: 22px; font-family: var(--font-heading); font-size: clamp(1.3rem, 1.1rem + .8vw, 1.75rem); line-height: 1.4; max-width: 22em; }
-.philosophy .prose { margin-top: 22px; }
-.areas { margin-top: 56px; display: grid; gap: 20px; }
+.areas { margin-top: 32px; display: grid; gap: 16px; }
 .area { background: var(--hb-cream); border-radius: var(--radius) var(--radius) var(--motif) var(--radius); padding: 26px 24px; }
-.area h3 { font-size: 26px; margin-bottom: 10px; }
+.area h3 { font-size: 24px; margin-bottom: 8px; }
+.area h3 span { display: block; margin-bottom: 6px; font-family: var(--font-body); font-size: 14px; letter-spacing: .08em; color: var(--hb-slate); }
 .area p { font-size: 16px; }
-.philosophy__goal { margin-top: 40px; max-width: 46em; }
-.philosophy__goal p + p { margin-top: 16px; }
-@media (min-width: 760px) { .areas { grid-template-columns: 1fr 1fr; gap: 24px; } .area { padding: 32px; } }
+@media (min-width: 760px) { .area { padding: 28px 32px; } }
 @media (min-width: 860px) {
   .philosophy { padding: 112px 0; }
   .philosophy__top { grid-template-columns: 5fr 6fr; gap: 80px; }
   .philosophy__photo { max-width: 480px; }
 }
 
-/* ============ BIG QUOTE ============ */
-.mantra { padding: 80px 0; text-align: center; }
-.mantra blockquote { margin: 0 auto; max-width: 18em; font-family: var(--font-heading); font-size: clamp(1.9rem, 1.3rem + 2.6vw, 3.4rem); line-height: 1.18; }
-.mantra blockquote em { display: block; }
-.mantra p { margin: 26px auto 0; max-width: 34em; font-size: 18px; color: var(--hb-slate); }
-.mantra::before { content: ""; display: block; width: 1px; height: 56px; background: var(--hb-sage); margin: 0 auto 36px; }
-@media (min-width: 860px) { .mantra { padding: 120px 0; } }
-
-/* ============ APPROACH ============ */
-.approach { background: var(--hb-white); border-top: 1px solid var(--hb-mist); padding: 72px 0 80px; }
-.approach__grid { display: grid; gap: 36px; }
-.approach .prose { font-size: 18px; }
-.signoff { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--hb-mist); max-width: 34em; }
-.signoff p { font-size: 18px; }
-.signoff .signoff__name { margin-top: 14px; font-family: var(--font-heading); font-style: italic; font-size: 34px; line-height: 1.1; }
-.signoff .signoff__small { font-size: 15px; color: var(--hb-slate); margin-top: 4px; }
-@media (min-width: 860px) {
-  .approach { padding: 104px 0; }
-  .approach__grid { grid-template-columns: 5fr 7fr; gap: 80px; align-items: start; }
-}
-
 /* ============ BOOKING BAND ============ */
 .book { background: var(--hb-nude); color: var(--hb-charcoal); padding: 72px 0; }
 .book__grid { display: grid; gap: 44px; }
-.book h2 { font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3.5rem); max-width: 14ch; }
+.book h2 { font-size: clamp(1.9rem, 1.4rem + 2vw, 3rem); max-width: 18ch; }
 .book__text { margin-top: 18px; max-width: 30em; }
 .book__actions { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
 .details { border-top: 1px solid rgba(53, 54, 60, .3); }
@@ -367,9 +343,9 @@ button:disabled { cursor: not-allowed; }
       <div class="intro__copy">
         <p class="label">About me</p>
         <h1 id="intro-title">Hello, I'm Ami.</h1>
-        <p class="intro__lead">A mum of two, a beauty enthusiast and the founder of Honey Blush Beauty.</p>
+        <p class="intro__lead">A mum of two, sculptural facialist, and the founder of Honey Blush Beauty.</p>
         <div class="prose">
-          <p>My passion for beauty goes beyond what we see on the surface. I believe looking and feeling good is about more than simply treating our skin or chasing a youthful appearance. It's about understanding our face and body, caring for ourselves and embracing a more holistic approach to beauty.</p>
+          <p>My passion for beauty goes far beyond the surface. With a background in cosmetic science and hands-on holistic treatments, I believe looking and feeling your best isn't about chasing perfection. It's about understanding your face and body, releasing stored tension, and caring for yourself naturally.</p>
         </div>
       </div>
     </div>
@@ -382,18 +358,17 @@ button:disabled { cursor: not-allowed; }
         <p class="label">My story</p>
         <h2 class="sec-title" id="journey-title">My journey into beauty</h2>
         <div class="prose">
-          <p>My journey began with studying Cosmetic Science and Cosmetic Brand Management, where I developed an understanding of the science behind beauty, skin and cosmetic products.</p>
-          <p>But my curiosity didn't stop there. I wanted to understand more about the face and body, how they work and how specialised treatments could support natural-looking results and overall wellbeing.</p>
-          <p>This passion led me to pursue further education in facial and body sculpting treatments, continually investing in my knowledge and practical skills.</p>
+          <p>My journey began with studying Cosmetic Science and Cosmetic Brand Management, giving me a deep understanding of the science behind skin and ingredients. Over time, my curiosity led me beyond topical skincare, exploring how the face and body work together, and how specialised hands-on sculpting can support natural-looking results and overall wellbeing.</p>
+            <p>That passion inspired me to train in advanced facial sculpting, buccal massage, and non-invasive body contouring, continuously refining my touch so every treatment feels thoughtful, restorative, and tailored to you.</p>
         </div>
-        <p class="journey__note">I believe learning never stops. Every new technique and every opportunity to expand my knowledge helps me become a better therapist and provide more thoughtful, personalised treatments for my clients.</p>
+        <p class="journey__note">I believe learning never stops. Every new technique helps me become a better practitioner and deliver more thoughtful, personalised care for my clients.</p>
       </div>
       <div class="training">
         <h3>My training includes</h3>
         <ul>
           <li><p>Cosmetic Science</p></li>
           <li><p>Cosmetic Brand Management</p></li>
-          <li><p>Body Sculpting training <span>with Gingerella Rox</span></p></li>
+          <li><p>Body Sculpting training</p></li>
           <li><p>Osteopathic Facial Sculpting Massage training</p></li>
           <li><p>European Sculptural Massage Techniques</p></li>
           <!-- CHECK: Ami's doc spells "Isabela Loneragan" / "Skinforme"; skinforme.com spells "Isabella Loneragan" / "Skinformé" -->
@@ -413,57 +388,21 @@ button:disabled { cursor: not-allowed; }
         </figure>
         <div>
           <p class="label">My philosophy</p>
-          <h2 class="sec-title" id="philosophy-title">Beauty beyond the surface</h2>
-          <p class="philosophy__lead">Your face doesn't exist in isolation. And your body deserves the same understanding.</p>
-          <div class="prose">
-            <p>I believe beauty is about more than treating what we see on the surface.</p>
-            <p>Our face and body are connected to our overall wellbeing. Facial and body muscles, connective tissue, lymphatic flow, posture and everyday tension can all influence how we look and feel.</p>
-            <p>That's why my approach goes beyond traditional beauty treatments.</p>
+          <h2 class="sec-title" id="philosophy-title">Thoughtful, natural care, inside and out</h2>
+          <div class="areas">
+            <article class="area">
+              <h3><span>01</span>Skin-First Transparency</h3>
+              <p>Informed by cosmetic science, every formula and touch is chosen with intention, free from unnecessary synthetic fragrances and harsh fillers.</p>
+            </article>
+            <article class="area">
+              <h3><span>02</span>Release Before Lift</h3>
+              <p>True facial sculpting starts by melting deep muscle and jaw tension, allowing your natural contours and circulation to restore themselves.</p>
+            </article>
+            <article class="area">
+              <h3><span>03</span>Calm, Unhurried Rituals</h3>
+              <p>Beauty shouldn't feel rushed or clinical. My home studio in Currumbin Waters is a quiet space where your nervous system can unwind as much as your skin.</p>
+            </article>
           </div>
-        </div>
-      </div>
-      <div class="areas">
-        <article class="area">
-          <h3>For the face</h3>
-          <p>I focus on specialised facial sculpting massage, buccal techniques, lymphatic drainage and facial tension release to support natural-looking contours and a refreshed, radiant appearance.</p>
-        </article>
-        <article class="area">
-          <h3>For the body</h3>
-          <p>I combine targeted body sculpting techniques and skin-tightening technologies to help improve the appearance of body contours and skin firmness.</p>
-        </article>
-      </div>
-      <div class="philosophy__goal prose">
-        <p>My goal is to understand your individual concerns and choose treatments that support your desired outcomes, rather than taking a one-size-fits-all approach.</p>
-        <p>I believe beauty isn't about chasing perfection or relying on quick fixes. It's about understanding your body, caring for yourself and embracing the natural ageing journey.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- MANTRA -->
-  <section class="mantra" aria-label="Ami's philosophy in one line">
-    <div class="wrap">
-      <blockquote>Don't just treat the skin. <em>Understand the face. Understand the body.</em></blockquote>
-      <p>Because true beauty is not about changing who you are. It's about understanding, nurturing and bringing out the best in what you already have.</p>
-    </div>
-  </section>
-
-  <!-- APPROACH -->
-  <section class="approach" aria-labelledby="approach-title">
-    <div class="wrap approach__grid">
-      <div>
-        <p class="label">My approach</p>
-        <h2 class="sec-title" id="approach-title">At Honey Blush Beauty, every client is treated as an individual.</h2>
-      </div>
-      <div>
-        <div class="prose">
-          <p>I take the time to understand your concerns, listen to what you want to achieve and tailor treatments to suit your needs.</p>
-          <p>Whether you're looking to refresh tired-looking skin, address facial puffiness, release facial tension, enhance your natural facial contours, improve the appearance of stubborn body areas or support firmer-looking skin, my approach is personal, considered and focused on your individual goals.</p>
-          <p>I want every visit to be more than just a treatment. It's your time to slow down, reconnect with yourself and feel cared for.</p>
-        </div>
-        <div class="signoff">
-          <p>I look forward to seeing you.</p>
-          <p class="signoff__name">With love, Ami Amalia</p>
-          <p class="signoff__small">Founder, Honey Blush Beauty</p>
         </div>
       </div>
     </div>
@@ -473,10 +412,9 @@ button:disabled { cursor: not-allowed; }
   <section class="book" id="contact" aria-labelledby="book-title">
     <div class="wrap book__grid">
       <div>
-        <h2 id="book-title">Book a time that suits you.</h2>
-        <p class="book__text">Choose your treatment and time online. Have a question first? Send Ami a message.</p>
+        <h2 id="book-title">Ready to experience a calmer approach to skin and sculpting?</h2>
         <div class="book__actions">
-          <a class="btn btn--blush btn--edge" href="https://tinyurl.com/ytn844vb" target="_blank" rel="noopener">Book your visit<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="btn btn--blush btn--edge" href="https://tinyurl.com/ytn844vb" target="_blank" rel="noopener">Book a Treatment<span class="sr-only"> (opens in a new tab)</span></a>
           <a class="link" href="https://wa.me/61410191336" target="_blank" rel="noopener">Message Ami on WhatsApp<span class="sr-only"> (opens in a new tab)</span></a>
         </div>
       </div>
