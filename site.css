@@ -449,6 +449,8 @@ button:disabled { cursor: not-allowed; }
 .ba { margin: 0; }
 .ba a { display: block; }
 .ba img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--radius); background: var(--hb-mist); }
+.gallery--natural .ba img { aspect-ratio: auto; object-fit: contain; }
+.gallery--natural .ba-grid { align-items: start; }
 .ba figcaption { margin-top: 10px; font-size: 15px; color: var(--hb-slate); }
 .gallery-note { padding: 0 0 56px; }
 .gallery--alt + .gallery-note { background: var(--hb-white); }
