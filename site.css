@@ -438,3 +438,24 @@ button:disabled { cursor: not-allowed; }
 .legal a { text-underline-offset: 4px; }
 .legal__updated { margin-top: 16px; font-size: 15px; color: var(--hb-slate); }
 .footer__legal { align-items: center; }
+
+/* ============ GALLERY (before/after) ============ */
+.gallery__jump { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 16px; font-weight: 500; }
+.gallery { padding: 64px 0 72px; }
+.gallery--alt { background: var(--hb-white); border-top: 1px solid var(--hb-mist); }
+.gallery__head { display: grid; gap: 16px; margin-bottom: 36px; }
+.gallery__text { max-width: 34em; margin-bottom: 12px; }
+.ba-grid { display: grid; gap: 28px; }
+.ba { margin: 0; }
+.ba a { display: block; }
+.ba img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--radius); background: var(--hb-mist); }
+.ba figcaption { margin-top: 10px; font-size: 15px; color: var(--hb-slate); }
+.gallery-note { padding: 0 0 56px; }
+.gallery--alt + .gallery-note { background: var(--hb-white); }
+.gallery-note p { font-size: 15px; color: var(--hb-slate); max-width: 40em; }
+@media (min-width: 640px) { .ba-grid { grid-template-columns: 1fr 1fr; gap: 28px 24px; } }
+@media (min-width: 1000px) {
+  .gallery { padding: 96px 0 104px; }
+  .gallery__head { grid-template-columns: 5fr 6fr; gap: 64px; align-items: end; margin-bottom: 48px; }
+  .ba-grid { grid-template-columns: repeat(3, 1fr); }
+}
