@@ -135,6 +135,10 @@ button:disabled { cursor: not-allowed; }
 .header .btn { min-height: 44px; padding: 0 14px; }
 .header__actions { gap: 8px; }
 @media (max-width: 399px) { .header .wordmark { font-size: 18px; } }
+/* logo image (Ami's current logo, from the old site) */
+.wordmark img { display: block; height: 46px; width: auto; }
+@media (min-width: 1180px) { .header .wordmark img { height: 54px; } }
+.footer .wordmark img { height: 72px; }
 @media (min-width: 640px) { .header .btn { padding: 0 18px; } }
 .menu-btn {
   min-height: 44px; min-width: 44px; padding: 0 14px;
